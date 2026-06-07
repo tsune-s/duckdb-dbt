@@ -1,0 +1,8 @@
+duckdb_dbt_sales_quest:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/sales_quest.duckdb
+      schema: main
+      threads: 1

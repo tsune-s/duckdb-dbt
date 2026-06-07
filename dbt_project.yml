@@ -1,0 +1,11 @@
+name: duckdb_dbt_sales_quest
+version: "1.0"
+config-version: 2
+
+profile: duckdb_dbt_sales_quest
+
+model-paths: ["models"]
+
+models:
+  duckdb_dbt_sales_quest:
+    +materialized: view
